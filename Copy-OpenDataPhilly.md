@@ -1,4 +1,4 @@
-After installing CKAN, use the following commands with [ckanapi](https://github.com/ckan/ckanapi) to copy OpenDataPhilly's metadata.
+After installing CKAN, use the following commands with [ckanapi](https://github.com/ckan/ckanapi) and [jq](http://stedolan.github.io/jq/) to copy OpenDataPhilly's metadata.
 
 To copy the organizations
 ```bash

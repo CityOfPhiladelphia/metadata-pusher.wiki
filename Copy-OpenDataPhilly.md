@@ -17,6 +17,6 @@ $ ckanapi dump groups --all -q -r https://opendataphilly.org \
 To copy the datasets
 ```bash
 $ ckanapi dump datasets --all -q -r https://opendataphilly.org \
-   | jq --compact-output '{license_id, license_title, maintainer, maintainer_email, name, notes, organization: {name: .organization.name}, resources: [.resources[] | {url, name, format, description}]}' \
+   | jq --compact-output '{name, title, notes, license_id, license_title, maintainer, maintainer_email, owner_org: .organization.name, extras, groups: [.groups[] | {name}], resources: [.resources[] | {url, name, format, description}]}' \
    | ckanapi load datasets -c $CKAN_INI
 ```

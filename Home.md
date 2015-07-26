@@ -1,1 +1,1 @@
-Welcome to the metadata-pusher wiki!
+Welcome to the metadata-pusher wiki! Use [this guide](https://github.com/CityOfPhiladelphia/metadata-pusher/wiki/Copy-OpenDataPhilly) to make a copy of OpenDataPhilly
